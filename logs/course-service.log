@@ -1,0 +1,265 @@
+2025-12-06T18:29:09.496+04:00  INFO 18284 --- [course-service] [main] c.e.c.CourseServiceApplication           : Starting CourseServiceApplication using Java 17.0.16 with PID 18284 (C:\Users\User\IdeaProjects\course-service\build\classes\java\main started by User in C:\Users\User\IdeaProjects\course-service)
+2025-12-06T18:29:09.507+04:00  INFO 18284 --- [course-service] [main] c.e.c.CourseServiceApplication           : No active profile set, falling back to 1 default profile: "default"
+2025-12-06T18:29:11.256+04:00  INFO 18284 --- [course-service] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-12-06T18:29:11.386+04:00  INFO 18284 --- [course-service] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 105 ms. Found 1 JPA repository interface.
+2025-12-06T18:29:11.645+04:00  INFO 18284 --- [course-service] [main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=6b3ae123-1207-3053-abb5-a6bf449338e3
+2025-12-06T18:29:12.474+04:00  INFO 18284 --- [course-service] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8082 (http)
+2025-12-06T18:29:12.653+04:00  INFO 18284 --- [course-service] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 3034 ms
+2025-12-06T18:29:13.461+04:00  INFO 18284 --- [course-service] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-12-06T18:29:13.630+04:00  INFO 18284 --- [course-service] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 7.1.8.Final
+2025-12-06T18:29:14.837+04:00  INFO 18284 --- [course-service] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-12-06T18:29:14.923+04:00  INFO 18284 --- [course-service] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-12-06T18:29:15.421+04:00  INFO 18284 --- [course-service] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@1868ed54
+2025-12-06T18:29:15.425+04:00  INFO 18284 --- [course-service] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-12-06T18:29:15.586+04:00  WARN 18284 --- [course-service] [main] org.hibernate.orm.deprecation            : HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-12-06T18:29:15.691+04:00  INFO 18284 --- [course-service] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://localhost:5432/postgres]
+	Database driver: PostgreSQL JDBC Driver
+	Database dialect: PostgreSQLDialect
+	Database version: 18.0
+	Default catalog/schema: postgres/public
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: none
+	Pool: DatasourceConnectionProviderImpl
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-12-06T18:29:17.988+04:00  INFO 18284 --- [course-service] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-12-06T18:29:18.287+04:00  INFO 18284 --- [course-service] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-12-06T18:29:18.483+04:00  INFO 18284 --- [course-service] [main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2025-12-06T18:29:19.059+04:00  WARN 18284 --- [course-service] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-12-06T18:29:19.669+04:00 DEBUG 18284 --- [course-service] [main] s.w.s.m.m.a.RequestMappingHandlerMapping : 7 mappings in 'requestMappingHandlerMapping'
+2025-12-06T18:29:19.730+04:00 DEBUG 18284 --- [course-service] [main] o.s.w.s.handler.SimpleUrlHandlerMapping  : Patterns [/webjars/**, /**] in 'resourceHandlerMapping'
+2025-12-06T18:29:19.787+04:00 DEBUG 18284 --- [course-service] [main] s.w.s.m.m.a.RequestMappingHandlerAdapter : ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 1 RequestBodyAdvice, 1 ResponseBodyAdvice
+2025-12-06T18:29:19.894+04:00 DEBUG 18284 --- [course-service] [main] .m.m.a.ExceptionHandlerExceptionResolver : ControllerAdvice beans: 0 @ExceptionHandler, 1 ResponseBodyAdvice
+2025-12-06T18:29:20.480+04:00  INFO 18284 --- [course-service] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8082 (http) with context path '/'
+2025-12-06T18:29:20.695+04:00  INFO 18284 --- [course-service] [main] c.e.c.CourseServiceApplication           : Started CourseServiceApplication in 13.029 seconds (process running for 14.899)
+2025-12-06T18:29:20.701+04:00  INFO 18284 --- [course-service] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2025-12-06T18:29:21.135+04:00  INFO 18284 --- [course-service] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2025-12-06T18:29:21.147+04:00  INFO 18284 --- [course-service] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-12-06T18:29:21.151+04:00  INFO 18284 --- [course-service] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-12-06T18:29:21.157+04:00  INFO 18284 --- [course-service] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2025-12-06T18:45:04.038+04:00  INFO 11728 --- [course-service] [main] c.e.c.CourseServiceApplication           : Starting CourseServiceApplication using Java 17.0.16 with PID 11728 (C:\Users\User\IdeaProjects\course-service\build\classes\java\main started by User in C:\Users\User\IdeaProjects\course-service)
+2025-12-06T18:45:04.049+04:00  INFO 11728 --- [course-service] [main] c.e.c.CourseServiceApplication           : No active profile set, falling back to 1 default profile: "default"
+2025-12-06T18:45:06.630+04:00  INFO 11728 --- [course-service] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-12-06T18:45:06.801+04:00  INFO 11728 --- [course-service] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 139 ms. Found 1 JPA repository interface.
+2025-12-06T18:45:07.181+04:00  INFO 11728 --- [course-service] [main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=0c1aa31a-861f-3db7-87f3-8af269ba8e8a
+2025-12-06T18:45:08.290+04:00  INFO 11728 --- [course-service] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8082 (http)
+2025-12-06T18:45:08.334+04:00  INFO 11728 --- [course-service] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-12-06T18:45:08.336+04:00  INFO 11728 --- [course-service] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.14]
+2025-12-06T18:45:08.634+04:00  INFO 11728 --- [course-service] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 4442 ms
+2025-12-06T18:45:09.311+04:00  INFO 11728 --- [course-service] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-12-06T18:45:09.515+04:00  INFO 11728 --- [course-service] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 7.1.8.Final
+2025-12-06T18:45:11.098+04:00  INFO 11728 --- [course-service] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-12-06T18:45:11.217+04:00  INFO 11728 --- [course-service] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-12-06T18:45:11.753+04:00  INFO 11728 --- [course-service] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@7981963f
+2025-12-06T18:45:11.762+04:00  INFO 11728 --- [course-service] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-12-06T18:45:11.924+04:00  WARN 11728 --- [course-service] [main] org.hibernate.orm.deprecation            : HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-12-06T18:45:12.016+04:00  INFO 11728 --- [course-service] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://localhost:5432/postgres]
+	Database driver: PostgreSQL JDBC Driver
+	Database dialect: PostgreSQLDialect
+	Database version: 18.0
+	Default catalog/schema: postgres/public
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: none
+	Pool: DatasourceConnectionProviderImpl
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-12-06T18:45:14.636+04:00  INFO 11728 --- [course-service] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-12-06T18:45:14.916+04:00  INFO 11728 --- [course-service] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-12-06T18:45:15.157+04:00  INFO 11728 --- [course-service] [main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2025-12-06T18:45:15.754+04:00  WARN 11728 --- [course-service] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-12-06T18:45:16.399+04:00 DEBUG 11728 --- [course-service] [main] s.w.s.m.m.a.RequestMappingHandlerMapping : 8 mappings in 'requestMappingHandlerMapping'
+2025-12-06T18:45:16.463+04:00 DEBUG 11728 --- [course-service] [main] o.s.w.s.handler.SimpleUrlHandlerMapping  : Patterns [/webjars/**, /**] in 'resourceHandlerMapping'
+2025-12-06T18:45:16.520+04:00 DEBUG 11728 --- [course-service] [main] s.w.s.m.m.a.RequestMappingHandlerAdapter : ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 1 RequestBodyAdvice, 1 ResponseBodyAdvice
+2025-12-06T18:45:16.642+04:00 DEBUG 11728 --- [course-service] [main] .m.m.a.ExceptionHandlerExceptionResolver : ControllerAdvice beans: 0 @ExceptionHandler, 1 ResponseBodyAdvice
+2025-12-06T18:45:17.337+04:00  INFO 11728 --- [course-service] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8082 (http) with context path '/'
+2025-12-06T18:45:17.612+04:00  INFO 11728 --- [course-service] [main] c.e.c.CourseServiceApplication           : Started CourseServiceApplication in 15.1 seconds (process running for 16.947)
+2025-12-06T18:47:10.171+04:00  INFO 11728 --- [course-service] [http-nio-8082-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-12-06T18:47:10.172+04:00  INFO 11728 --- [course-service] [http-nio-8082-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-12-06T18:47:10.173+04:00 DEBUG 11728 --- [course-service] [http-nio-8082-exec-2] o.s.web.servlet.DispatcherServlet        : Detected StandardServletMultipartResolver
+2025-12-06T18:47:10.173+04:00 DEBUG 11728 --- [course-service] [http-nio-8082-exec-2] o.s.web.servlet.DispatcherServlet        : Detected AcceptHeaderLocaleResolver
+2025-12-06T18:47:10.175+04:00 DEBUG 11728 --- [course-service] [http-nio-8082-exec-2] o.s.web.servlet.DispatcherServlet        : Detected org.springframework.web.servlet.view.DefaultRequestToViewNameTranslator@37f60cd4
+2025-12-06T18:47:10.178+04:00 DEBUG 11728 --- [course-service] [http-nio-8082-exec-2] o.s.web.servlet.DispatcherServlet        : Detected org.springframework.web.servlet.support.SessionFlashMapManager@6b23897a
+2025-12-06T18:47:10.180+04:00 DEBUG 11728 --- [course-service] [http-nio-8082-exec-2] o.s.web.servlet.DispatcherServlet        : enableLoggingRequestDetails='false': request parameters and headers will be masked to prevent unsafe logging of potentially sensitive data
+2025-12-06T18:47:10.180+04:00  INFO 11728 --- [course-service] [http-nio-8082-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 7 ms
+2025-12-06T18:47:10.204+04:00 DEBUG 11728 --- [course-service] [http-nio-8082-exec-2] o.s.web.servlet.DispatcherServlet        : POST "/api/courses/sendMail", parameters={}
+2025-12-06T18:47:10.232+04:00 DEBUG 11728 --- [course-service] [http-nio-8082-exec-2] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.courseservice.controller.CourseController#sendMail(String, String, String)
+2025-12-06T18:47:10.280+04:00 DEBUG 11728 --- [course-service] [http-nio-8082-exec-2] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json;charset=UTF-8" to ["{<EOL><EOL>    "to":"elessar347@gmail.com",<EOL><EOL>    "subject":"Sending mail"<EOL><EOL>    "body":"hello world"<EOL><EOL>}"]
+2025-12-06T18:47:10.295+04:00 DEBUG 11728 --- [course-service] [http-nio-8082-exec-2] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json;charset=UTF-8" to []
+2025-12-06T18:47:10.308+04:00  WARN 11728 --- [course-service] [http-nio-8082-exec-2] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.http.converter.HttpMessageNotReadableException: Required request body is missing: public void com.example.courseservice.controller.CourseController.sendMail(java.lang.String,java.lang.String,java.lang.String)]
+2025-12-06T18:47:10.310+04:00 DEBUG 11728 --- [course-service] [http-nio-8082-exec-2] o.s.web.servlet.DispatcherServlet        : Completed 400 BAD_REQUEST
+2025-12-06T18:47:10.329+04:00 DEBUG 11728 --- [course-service] [http-nio-8082-exec-2] o.s.web.servlet.DispatcherServlet        : "ERROR" dispatch for GET "/error", parameters={}
+2025-12-06T18:47:10.332+04:00 DEBUG 11728 --- [course-service] [http-nio-8082-exec-2] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to org.springframework.boot.webmvc.autoconfigure.error.BasicErrorController#error(HttpServletRequest)
+2025-12-06T18:47:10.352+04:00 DEBUG 11728 --- [course-service] [http-nio-8082-exec-2] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2025-12-06T18:47:10.354+04:00 DEBUG 11728 --- [course-service] [http-nio-8082-exec-2] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [{timestamp=Sat Dec 06 18:47:10 AZT 2025, status=400, error=Bad Request, path=/api/courses/sendMail}]
+2025-12-06T18:47:10.475+04:00 DEBUG 11728 --- [course-service] [http-nio-8082-exec-2] o.s.web.servlet.DispatcherServlet        : Exiting from "ERROR" dispatch, status 400
+2025-12-06T18:47:14.533+04:00 DEBUG 11728 --- [course-service] [http-nio-8082-exec-4] o.s.web.servlet.DispatcherServlet        : POST "/api/courses/sendMail", parameters={}
+2025-12-06T18:47:14.534+04:00 DEBUG 11728 --- [course-service] [http-nio-8082-exec-4] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.courseservice.controller.CourseController#sendMail(String, String, String)
+2025-12-06T18:47:14.536+04:00 DEBUG 11728 --- [course-service] [http-nio-8082-exec-4] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json;charset=UTF-8" to ["{<EOL><EOL>    "to":"elessar347@gmail.com",<EOL><EOL>    "subject":"Sending mail",<EOL><EOL>    "body":"hello world"<EOL><EOL>}"]
+2025-12-06T18:47:14.537+04:00 DEBUG 11728 --- [course-service] [http-nio-8082-exec-4] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json;charset=UTF-8" to []
+2025-12-06T18:47:14.550+04:00  WARN 11728 --- [course-service] [http-nio-8082-exec-4] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.http.converter.HttpMessageNotReadableException: Required request body is missing: public void com.example.courseservice.controller.CourseController.sendMail(java.lang.String,java.lang.String,java.lang.String)]
+2025-12-06T18:47:14.552+04:00 DEBUG 11728 --- [course-service] [http-nio-8082-exec-4] o.s.web.servlet.DispatcherServlet        : Completed 400 BAD_REQUEST
+2025-12-06T18:47:14.553+04:00 DEBUG 11728 --- [course-service] [http-nio-8082-exec-4] o.s.web.servlet.DispatcherServlet        : "ERROR" dispatch for GET "/error", parameters={}
+2025-12-06T18:47:14.554+04:00 DEBUG 11728 --- [course-service] [http-nio-8082-exec-4] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to org.springframework.boot.webmvc.autoconfigure.error.BasicErrorController#error(HttpServletRequest)
+2025-12-06T18:47:14.557+04:00 DEBUG 11728 --- [course-service] [http-nio-8082-exec-4] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2025-12-06T18:47:14.558+04:00 DEBUG 11728 --- [course-service] [http-nio-8082-exec-4] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [{timestamp=Sat Dec 06 18:47:14 AZT 2025, status=400, error=Bad Request, path=/api/courses/sendMail}]
+2025-12-06T18:47:14.562+04:00 DEBUG 11728 --- [course-service] [http-nio-8082-exec-4] o.s.web.servlet.DispatcherServlet        : Exiting from "ERROR" dispatch, status 400
+2025-12-06T18:47:16.488+04:00 DEBUG 11728 --- [course-service] [http-nio-8082-exec-6] o.s.web.servlet.DispatcherServlet        : POST "/api/courses/sendMail", parameters={}
+2025-12-06T18:47:16.489+04:00 DEBUG 11728 --- [course-service] [http-nio-8082-exec-6] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.courseservice.controller.CourseController#sendMail(String, String, String)
+2025-12-06T18:47:16.491+04:00 DEBUG 11728 --- [course-service] [http-nio-8082-exec-6] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json;charset=UTF-8" to ["{<EOL><EOL>    "to":"elessar347@gmail.com",<EOL><EOL>    "subject":"Sending mail",<EOL><EOL>    "body":"hello world"<EOL><EOL>}"]
+2025-12-06T18:47:16.493+04:00 DEBUG 11728 --- [course-service] [http-nio-8082-exec-6] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json;charset=UTF-8" to []
+2025-12-06T18:47:16.494+04:00  WARN 11728 --- [course-service] [http-nio-8082-exec-6] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.http.converter.HttpMessageNotReadableException: Required request body is missing: public void com.example.courseservice.controller.CourseController.sendMail(java.lang.String,java.lang.String,java.lang.String)]
+2025-12-06T18:47:16.495+04:00 DEBUG 11728 --- [course-service] [http-nio-8082-exec-6] o.s.web.servlet.DispatcherServlet        : Completed 400 BAD_REQUEST
+2025-12-06T18:47:16.497+04:00 DEBUG 11728 --- [course-service] [http-nio-8082-exec-6] o.s.web.servlet.DispatcherServlet        : "ERROR" dispatch for GET "/error", parameters={}
+2025-12-06T18:47:16.497+04:00 DEBUG 11728 --- [course-service] [http-nio-8082-exec-6] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to org.springframework.boot.webmvc.autoconfigure.error.BasicErrorController#error(HttpServletRequest)
+2025-12-06T18:47:16.499+04:00 DEBUG 11728 --- [course-service] [http-nio-8082-exec-6] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2025-12-06T18:47:16.500+04:00 DEBUG 11728 --- [course-service] [http-nio-8082-exec-6] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [{timestamp=Sat Dec 06 18:47:16 AZT 2025, status=400, error=Bad Request, path=/api/courses/sendMail}]
+2025-12-06T18:47:16.503+04:00 DEBUG 11728 --- [course-service] [http-nio-8082-exec-6] o.s.web.servlet.DispatcherServlet        : Exiting from "ERROR" dispatch, status 400
+2025-12-06T18:47:57.751+04:00 DEBUG 11728 --- [course-service] [http-nio-8082-exec-8] o.s.web.servlet.DispatcherServlet        : POST "/api/courses/sendMail", parameters={}
+2025-12-06T18:47:57.752+04:00 DEBUG 11728 --- [course-service] [http-nio-8082-exec-8] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.courseservice.controller.CourseController#sendMail(String, String, String)
+2025-12-06T18:47:57.755+04:00 DEBUG 11728 --- [course-service] [http-nio-8082-exec-8] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json;charset=UTF-8" to ["{<EOL><EOL>    "to":"elessar347@gmail.com",<EOL><EOL>    "subject":"Sending mail",<EOL><EOL>    "body":"hello world"<EOL><EOL>}"]
+2025-12-06T18:47:57.756+04:00 DEBUG 11728 --- [course-service] [http-nio-8082-exec-8] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json;charset=UTF-8" to []
+2025-12-06T18:47:57.758+04:00  WARN 11728 --- [course-service] [http-nio-8082-exec-8] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.http.converter.HttpMessageNotReadableException: Required request body is missing: public void com.example.courseservice.controller.CourseController.sendMail(java.lang.String,java.lang.String,java.lang.String)]
+2025-12-06T18:47:57.759+04:00 DEBUG 11728 --- [course-service] [http-nio-8082-exec-8] o.s.web.servlet.DispatcherServlet        : Completed 400 BAD_REQUEST
+2025-12-06T18:47:57.761+04:00 DEBUG 11728 --- [course-service] [http-nio-8082-exec-8] o.s.web.servlet.DispatcherServlet        : "ERROR" dispatch for GET "/error", parameters={}
+2025-12-06T18:47:57.763+04:00 DEBUG 11728 --- [course-service] [http-nio-8082-exec-8] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to org.springframework.boot.webmvc.autoconfigure.error.BasicErrorController#error(HttpServletRequest)
+2025-12-06T18:47:57.766+04:00 DEBUG 11728 --- [course-service] [http-nio-8082-exec-8] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2025-12-06T18:47:57.766+04:00 DEBUG 11728 --- [course-service] [http-nio-8082-exec-8] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [{timestamp=Sat Dec 06 18:47:57 AZT 2025, status=400, error=Bad Request, path=/api/courses/sendMail}]
+2025-12-06T18:47:57.769+04:00 DEBUG 11728 --- [course-service] [http-nio-8082-exec-8] o.s.web.servlet.DispatcherServlet        : Exiting from "ERROR" dispatch, status 400
+2025-12-06T18:51:00.191+04:00  INFO 11728 --- [course-service] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2025-12-06T18:51:00.690+04:00  INFO 11728 --- [course-service] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2025-12-06T18:51:00.727+04:00  INFO 11728 --- [course-service] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-12-06T18:51:00.739+04:00  INFO 11728 --- [course-service] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-12-06T18:51:00.747+04:00  INFO 11728 --- [course-service] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2025-12-06T18:51:13.251+04:00  INFO 12388 --- [course-service] [main] c.e.c.CourseServiceApplication           : Starting CourseServiceApplication using Java 17.0.16 with PID 12388 (C:\Users\User\IdeaProjects\course-service\build\classes\java\main started by User in C:\Users\User\IdeaProjects\course-service)
+2025-12-06T18:51:13.259+04:00  INFO 12388 --- [course-service] [main] c.e.c.CourseServiceApplication           : No active profile set, falling back to 1 default profile: "default"
+2025-12-06T18:51:14.495+04:00  INFO 12388 --- [course-service] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-12-06T18:51:14.585+04:00  INFO 12388 --- [course-service] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 73 ms. Found 1 JPA repository interface.
+2025-12-06T18:51:14.801+04:00  INFO 12388 --- [course-service] [main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=0c1aa31a-861f-3db7-87f3-8af269ba8e8a
+2025-12-06T18:51:15.436+04:00  INFO 12388 --- [course-service] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8082 (http)
+2025-12-06T18:51:15.459+04:00  INFO 12388 --- [course-service] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-12-06T18:51:15.460+04:00  INFO 12388 --- [course-service] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.14]
+2025-12-06T18:51:15.591+04:00  INFO 12388 --- [course-service] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 2238 ms
+2025-12-06T18:51:15.877+04:00  INFO 12388 --- [course-service] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-12-06T18:51:16.026+04:00  INFO 12388 --- [course-service] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 7.1.8.Final
+2025-12-06T18:51:17.067+04:00  INFO 12388 --- [course-service] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-12-06T18:51:17.145+04:00  INFO 12388 --- [course-service] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-12-06T18:51:17.510+04:00  INFO 12388 --- [course-service] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@6866e740
+2025-12-06T18:51:17.513+04:00  INFO 12388 --- [course-service] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-12-06T18:51:17.585+04:00  WARN 12388 --- [course-service] [main] org.hibernate.orm.deprecation            : HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-12-06T18:51:17.640+04:00  INFO 12388 --- [course-service] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://localhost:5432/postgres]
+	Database driver: PostgreSQL JDBC Driver
+	Database dialect: PostgreSQLDialect
+	Database version: 18.0
+	Default catalog/schema: postgres/public
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: none
+	Pool: DatasourceConnectionProviderImpl
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-12-06T18:51:19.497+04:00  INFO 12388 --- [course-service] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-12-06T18:51:19.643+04:00  INFO 12388 --- [course-service] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-12-06T18:51:19.808+04:00  INFO 12388 --- [course-service] [main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2025-12-06T18:51:20.226+04:00  WARN 12388 --- [course-service] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-12-06T18:51:20.690+04:00 DEBUG 12388 --- [course-service] [main] s.w.s.m.m.a.RequestMappingHandlerMapping : 8 mappings in 'requestMappingHandlerMapping'
+2025-12-06T18:51:20.742+04:00 DEBUG 12388 --- [course-service] [main] o.s.w.s.handler.SimpleUrlHandlerMapping  : Patterns [/webjars/**, /**] in 'resourceHandlerMapping'
+2025-12-06T18:51:20.796+04:00 DEBUG 12388 --- [course-service] [main] s.w.s.m.m.a.RequestMappingHandlerAdapter : ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 1 RequestBodyAdvice, 1 ResponseBodyAdvice
+2025-12-06T18:51:20.878+04:00 DEBUG 12388 --- [course-service] [main] .m.m.a.ExceptionHandlerExceptionResolver : ControllerAdvice beans: 0 @ExceptionHandler, 1 ResponseBodyAdvice
+2025-12-06T18:51:21.348+04:00  INFO 12388 --- [course-service] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8082 (http) with context path '/'
+2025-12-06T18:51:21.543+04:00  INFO 12388 --- [course-service] [main] c.e.c.CourseServiceApplication           : Started CourseServiceApplication in 9.404 seconds (process running for 10.981)
+2025-12-06T18:51:25.992+04:00  INFO 12388 --- [course-service] [http-nio-8082-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-12-06T18:51:25.992+04:00  INFO 12388 --- [course-service] [http-nio-8082-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-12-06T18:51:25.992+04:00 DEBUG 12388 --- [course-service] [http-nio-8082-exec-1] o.s.web.servlet.DispatcherServlet        : Detected StandardServletMultipartResolver
+2025-12-06T18:51:25.993+04:00 DEBUG 12388 --- [course-service] [http-nio-8082-exec-1] o.s.web.servlet.DispatcherServlet        : Detected AcceptHeaderLocaleResolver
+2025-12-06T18:51:25.994+04:00 DEBUG 12388 --- [course-service] [http-nio-8082-exec-1] o.s.web.servlet.DispatcherServlet        : Detected org.springframework.web.servlet.view.DefaultRequestToViewNameTranslator@5799b8a2
+2025-12-06T18:51:25.996+04:00 DEBUG 12388 --- [course-service] [http-nio-8082-exec-1] o.s.web.servlet.DispatcherServlet        : Detected org.springframework.web.servlet.support.SessionFlashMapManager@779cda39
+2025-12-06T18:51:25.996+04:00 DEBUG 12388 --- [course-service] [http-nio-8082-exec-1] o.s.web.servlet.DispatcherServlet        : enableLoggingRequestDetails='false': request parameters and headers will be masked to prevent unsafe logging of potentially sensitive data
+2025-12-06T18:51:25.996+04:00  INFO 12388 --- [course-service] [http-nio-8082-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 4 ms
+2025-12-06T18:51:26.013+04:00 DEBUG 12388 --- [course-service] [http-nio-8082-exec-1] o.s.web.servlet.DispatcherServlet        : POST "/api/courses/sendMail", parameters={}
+2025-12-06T18:51:26.034+04:00 DEBUG 12388 --- [course-service] [http-nio-8082-exec-1] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.courseservice.controller.CourseController#sendMail(MailRequest)
+2025-12-06T18:51:26.225+04:00 DEBUG 12388 --- [course-service] [http-nio-8082-exec-1] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json;charset=UTF-8" to [MailRequest(to=elessar347@gmail.com, subject=Sending mail, body=hello world)]
+2025-12-06T18:51:26.464+04:00 ERROR 12388 --- [course-service] [http-nio-8082-exec-1] c.e.courseservice.service.MailService    : Mail göndərilərkən xəta baş verdi. Alıcı: 'elessar347@gmail.com'
+
+org.springframework.mail.MailSendException: Mail server connection failed. Failed messages: org.eclipse.angus.mail.util.MailConnectException: Couldn't connect to host, port: host.gmail.com, 587; timeout -1;
+  nested exception is:
+	java.net.UnknownHostException: host.gmail.com
+	at org.springframework.mail.javamail.JavaMailSenderImpl.doSend(JavaMailSenderImpl.java:397) ~[spring-context-support-7.0.1.jar:7.0.1]
+	at org.springframework.mail.javamail.JavaMailSenderImpl.send(JavaMailSenderImpl.java:304) ~[spring-context-support-7.0.1.jar:7.0.1]
+	at org.springframework.mail.MailSender.send(MailSender.java:42) ~[spring-context-support-7.0.1.jar:7.0.1]
+	at com.example.courseservice.service.MailService.sendMail(MailService.java:25) ~[main/:na]
+	at com.example.courseservice.controller.CourseController.sendMail(CourseController.java:27) ~[main/:na]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[na:na]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77) ~[na:na]
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569) ~[na:na]
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:258) ~[spring-web-7.0.1.jar:7.0.1]
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:190) ~[spring-web-7.0.1.jar:7.0.1]
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:117) ~[spring-webmvc-7.0.1.jar:7.0.1]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:934) ~[spring-webmvc-7.0.1.jar:7.0.1]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:853) ~[spring-webmvc-7.0.1.jar:7.0.1]
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:86) ~[spring-webmvc-7.0.1.jar:7.0.1]
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:963) ~[spring-webmvc-7.0.1.jar:7.0.1]
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866) ~[spring-webmvc-7.0.1.jar:7.0.1]
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1003) ~[spring-webmvc-7.0.1.jar:7.0.1]
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:903) ~[spring-webmvc-7.0.1.jar:7.0.1]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:649) ~[tomcat-embed-core-11.0.14.jar:6.1]
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:874) ~[spring-webmvc-7.0.1.jar:7.0.1]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710) ~[tomcat-embed-core-11.0.14.jar:6.1]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:128) ~[tomcat-embed-core-11.0.14.jar:11.0.14]
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53) ~[tomcat-embed-websocket-11.0.14.jar:11.0.14]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107) ~[tomcat-embed-core-11.0.14.jar:11.0.14]
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100) ~[spring-web-7.0.1.jar:7.0.1]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.0.1.jar:7.0.1]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107) ~[tomcat-embed-core-11.0.14.jar:11.0.14]
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93) ~[spring-web-7.0.1.jar:7.0.1]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.0.1.jar:7.0.1]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107) ~[tomcat-embed-core-11.0.14.jar:11.0.14]
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:199) ~[spring-web-7.0.1.jar:7.0.1]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.0.1.jar:7.0.1]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107) ~[tomcat-embed-core-11.0.14.jar:11.0.14]
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165) ~[tomcat-embed-core-11.0.14.jar:11.0.14]
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:77) ~[tomcat-embed-core-11.0.14.jar:11.0.14]
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482) ~[tomcat-embed-core-11.0.14.jar:11.0.14]
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113) ~[tomcat-embed-core-11.0.14.jar:11.0.14]
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83) ~[tomcat-embed-core-11.0.14.jar:11.0.14]
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72) ~[tomcat-embed-core-11.0.14.jar:11.0.14]
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:341) ~[tomcat-embed-core-11.0.14.jar:11.0.14]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397) ~[tomcat-embed-core-11.0.14.jar:11.0.14]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63) ~[tomcat-embed-core-11.0.14.jar:11.0.14]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903) ~[tomcat-embed-core-11.0.14.jar:11.0.14]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1778) ~[tomcat-embed-core-11.0.14.jar:11.0.14]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52) ~[tomcat-embed-core-11.0.14.jar:11.0.14]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:946) ~[tomcat-embed-core-11.0.14.jar:11.0.14]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:480) ~[tomcat-embed-core-11.0.14.jar:11.0.14]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:57) ~[tomcat-embed-core-11.0.14.jar:11.0.14]
+	at java.base/java.lang.Thread.run(Thread.java:840) ~[na:na]
+Caused by: org.eclipse.angus.mail.util.MailConnectException: Couldn't connect to host, port: host.gmail.com, 587; timeout -1
+	at org.eclipse.angus.mail.smtp.SMTPTransport.openServer(SMTPTransport.java:2243) ~[angus-mail-2.0.5.jar:na]
+	at org.eclipse.angus.mail.smtp.SMTPTransport.protocolConnect(SMTPTransport.java:729) ~[angus-mail-2.0.5.jar:na]
+	at jakarta.mail.Service.connect(Service.java:345) ~[jakarta.mail-api-2.1.5.jar:na]
+	at org.springframework.mail.javamail.JavaMailSenderImpl.connectTransport(JavaMailSenderImpl.java:467) ~[spring-context-support-7.0.1.jar:7.0.1]
+	at org.springframework.mail.javamail.JavaMailSenderImpl.doSend(JavaMailSenderImpl.java:386) ~[spring-context-support-7.0.1.jar:7.0.1]
+	... 49 common frames omitted
+Caused by: java.net.UnknownHostException: host.gmail.com
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:572) ~[na:na]
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:327) ~[na:na]
+	at java.base/java.net.Socket.connect(Socket.java:633) ~[na:na]
+	at java.base/java.net.Socket.connect(Socket.java:583) ~[na:na]
+	at org.eclipse.angus.mail.util.SocketFetcher.createSocket(SocketFetcher.java:368) ~[angus-mail-2.0.5.jar:na]
+	at org.eclipse.angus.mail.util.SocketFetcher.getSocket(SocketFetcher.java:243) ~[angus-mail-2.0.5.jar:na]
+	at org.eclipse.angus.mail.smtp.SMTPTransport.openServer(SMTPTransport.java:2193) ~[angus-mail-2.0.5.jar:na]
+	... 53 common frames omitted
+
+2025-12-06T18:51:26.487+04:00 DEBUG 12388 --- [course-service] [http-nio-8082-exec-1] m.m.a.RequestResponseBodyMethodProcessor : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2025-12-06T18:51:26.488+04:00 DEBUG 12388 --- [course-service] [http-nio-8082-exec-1] m.m.a.RequestResponseBodyMethodProcessor : Nothing to write: null body
+2025-12-06T18:51:26.491+04:00 DEBUG 12388 --- [course-service] [http-nio-8082-exec-1] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2025-12-06T18:52:38.384+04:00  INFO 12388 --- [course-service] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2025-12-06T18:52:38.899+04:00  INFO 12388 --- [course-service] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2025-12-06T18:52:38.908+04:00  INFO 12388 --- [course-service] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-12-06T18:52:38.912+04:00  INFO 12388 --- [course-service] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-12-06T18:52:38.917+04:00  INFO 12388 --- [course-service] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
